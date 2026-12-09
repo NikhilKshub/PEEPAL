@@ -1,11 +1,18 @@
-:root{
-    --cream: #ffedb3;
-    --paper: #fff9e6;
-    --lavender: #E6E6FA;
-    --navy: #1e2340;
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: var(--space-2) var(--space-3);
 }
 
-body{
-    background:var(--cream);
-    color:var(--navy);
+main{
+    max-width: 60rem;
+    margin-inline: auto;
+}
+
+.card{
+    background:var(--paper);
+    border-radius: 0.25rem;
+    padding: var(--space-2);
+    border: 1px solid var(--lavender);
 }

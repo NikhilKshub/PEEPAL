@@ -1,0 +1,15 @@
+*, *::before, *::after{box-sizing: border-box;}
+
+body {
+    margin: 0;
+    font-family: var(--font-text);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    background: var(--cream);
+    color: var(--navy);
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family: var(--font-text);
+    font-weight:400;
+}
