@@ -13,3 +13,14 @@ h1, h2, h3, h4, h5, h6{
     font-family: var(--font-text);
     font-weight:400;
 }
+
+a{
+    color:inherit;
+    text-decoration:none;
+    font-size: 30px;
+}
+
+button{
+    font:inherit;
+    color:var(--navy);
+}
