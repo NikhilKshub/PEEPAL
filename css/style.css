@@ -1,0 +1,11 @@
+:root{
+    --cream: #ffedb3;
+    --paper: #fff9e6;
+    --lavender: #E6E6FA;
+    --navy: #1e2340;
+}
+
+body{
+    background:var(--cream);
+    color:var(--navy);
+}
