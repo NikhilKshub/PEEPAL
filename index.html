@@ -4,13 +4,16 @@
  
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Peepal</title>
-    <link rel="stylesheet" href="css/variables.css">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/style.css">
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
@@ -25,14 +28,25 @@
     <main>
         <section id="timeline">
             <h1>Your timeline</h1>
-            <p>Your memories will appear here.</p>
+            <svg id="timeline-svg" viewBox="0 0 400 800">
+                <path class="main-line" d="M 80 40 L 80 760" fill="none"
+                stroke="black"
+                stroke-width="2">
+                </path>
+                <path class="fork-line"
+                d="M 80 150 C 115 150, 150 165, 150, 200 L 150 325"
+                fill="none"
+                stroke="black"
+                stroke-width="1.5">
+                </path>
+                <circle cx="150" cy="235" r="6" class="memory-dot witnessed"></circle>
+                <circle cx="150" cy="280" r="6" class="memory-dot"></circle>
+                <circle cx="150" cy="325" r="6" class="memory-dot"></circle>
+            </svg>
         </section>
-        <article class="card">
-            A quiet afternoon spent under a tree, with nowhere else to be.
-        </article>
     </main>
 
-    <script src="js/script.js"></script>
+    <script type="module" src="js/script.js"></script>
 
 
 

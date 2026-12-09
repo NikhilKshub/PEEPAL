@@ -30,3 +30,24 @@ main{
     padding: var(--space-2);
     border: 1px solid var(--lavender);
 }
+
+.main-line{
+    fill: none;
+    stroke: var(--navy);
+    stroke-width:2;
+}
+
+.fork-line{
+    fill:none;
+    stroke:var(--navy-soft);
+    stroke-width:1.5;
+}
+
+.memory-dot{
+    fill:var(--lavender);
+    stroke:var(--navy-soft);
+}
+
+.witnessed{
+    fill:var(--green);
+}
