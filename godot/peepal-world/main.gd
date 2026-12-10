@@ -1,4 +1,3 @@
-
 extends Node2D
 
 var receive_callback

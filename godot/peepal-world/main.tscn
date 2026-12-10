@@ -1,10 +1,8 @@
 [gd_scene format=3 uid="uid://c8k28twrs2oao"]
 
 [ext_resource type="Script" uid="uid://dlka33t3pg5e4" path="res://main.gd" id="1_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://c22kir28hyoli" path="res://capsule.tscn" id="1_ig7tw"]
 
 [node name="Main" type="Node2D" unique_id=2020562180]
 script = ExtResource("1_0xm2m")
 
-[node name="Capsule" parent="." unique_id=1751965066 instance=ExtResource("1_ig7tw")]
-position = Vector2(580, 309)
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1023925784]

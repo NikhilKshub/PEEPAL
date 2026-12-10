@@ -5,6 +5,13 @@ const memoryTitle = document.getElementById("memory-title");
 const memoryText = document.getElementById("memory-text");
 const closeButton = document.getElementById("close-memory");
 
+iframe.addEventListener("load", function() {
+    iframe.contentWindow.addEventListener("keydown", function(event) {
+        event.stopImmediatePropagation();
+    }, true);
+});
+
+
 window.onMemoryClicked = function(id){
     if(typeof id !== "number" || id<1 || id>100){
         return;
