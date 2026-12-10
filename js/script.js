@@ -1,4 +1,5 @@
 const iframe = document.getElementById("world");
+const loadingLine = document.getElementById("loading");
 const memoryCard = document.getElementById("memory-card");
 const memoryTitle = document.getElementById("memory-title");
 const memoryText = document.getElementById("memory-text");
@@ -14,6 +15,8 @@ window.onMemoryClicked = function(id){
 };
 
 window.gameIsReady = function(){
+    iframe.classList.add("ready");
+    loadingLine.classList.add("hidden");
     const categories = ["Friends","Travel","Learning"];
     iframe.contentWindow.godotReceive(JSON.stringify(categories));
 };

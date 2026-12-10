@@ -13,6 +13,8 @@ config_version=5
 config/name="PeepalWorld"
 run/main_scene="uid://c8k28twrs2oao"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(1, 0.92941177, 0.7019608, 1)
+boot_splash/show_image=false
 config/icon="res://icon.svg"
 
 [display]
@@ -29,3 +31,4 @@ window/stretch/aspect="expand"
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(1, 0.92941177, 0.7019608, 1)
