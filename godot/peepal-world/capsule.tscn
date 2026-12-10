@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://c22kir28hyoli"]
+
+[ext_resource type="Script" uid="uid://b0061qv4tc180" path="res://capsule.gd" id="1_uxsg3"]
+[ext_resource type="Texture2D" uid="uid://miispxijcbn4" path="res://icon.svg" id="2_vsqmq"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_srsb4"]
+radius = 64.0
+
+[node name="Capsule" type="Area2D" unique_id=1751965066]
+script = ExtResource("1_uxsg3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=109467807]
+texture = ExtResource("2_vsqmq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=978880189]
+shape = SubResource("CircleShape2D_srsb4")
+
+[connection signal="input_event" from="." to="." method="_on_capsule_input_event"]
